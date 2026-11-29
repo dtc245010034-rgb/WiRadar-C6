@@ -43,6 +43,8 @@ jobs:
         run: |
           g++ -O2 -std=c++17 -Wall -Wextra -Werror -o test_csi_math tests/test_csi_math.cpp
           ./test_csi_math
+      - name: Dataset replay tool still builds against the firmware code
+        run: g++ -O2 -std=c++17 -Itests/stubs -Ifirmware/WiRadar_C6 -o eval_dataset tests/eval_dataset.cpp
 
   python:
     runs-on: ubuntu-latest

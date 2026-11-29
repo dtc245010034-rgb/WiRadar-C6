@@ -36,7 +36,7 @@ tích hợp đo nhiệt độ - độ ẩm (DHT11), hiển thị trên màn hìn
 | `case/` | Hộp in 3D **nằm ngang, lắp bằng khe** (`make_case.py`, STL, miếng thử, xem 3D `viewer.html`) |
 | `docs/WIRING.md` | Sơ đồ nối dây |
 | `docs/TESTING.md`, `docs/ROADMAP.md` | Kiểm thử (CI + việc cần đo trên board) và lộ trình BLE / Zigbee |
-| `tests/` | Test toán CSI trên máy tính (`g++`), chạy trong CI |
+| `tests/`, `scripts/eval_dataset.sh` | Test toán CSI trên máy tính (`g++`, chạy trong CI) và phát lại dữ liệu CSI công khai có nhãn để đánh giá (`docs/EVALUATION.md`) |
 | `docs/ARCHITECTURE.md` | **Sơ đồ hệ thống** (bản đầy đủ, bản Lite, thao tác nút) và các giao thức dùng |
 
 ## Nạp firmware (Arduino IDE hoặc arduino-cli)

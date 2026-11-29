@@ -16,6 +16,8 @@ Test so sánh đường tính **số nguyên** (chạy trên board) với đư�
 (kênh tĩnh + nhiễu + vật chuyển động), kiểm tra: sàn nhiễu lệch dưới 10 %, mọi quyết định phát hiện trùng nhau,
 các trường hợp biên (gói toàn 0, -128, một sóng mang quá lớn), trung vị và giới hạn trôi của sàn.
 
+**Dữ liệu thật công khai:** `./scripts/eval_dataset.sh` phát lại bộ Wallhack1.8k qua mã firmware thật; kết quả và giới hạn ở `docs/EVALUATION.md`.
+
 > Dữ liệu tổng hợp chỉ chứng minh hai cách tính cho kết quả như nhau. **Nó không thay cho đo thật trên board.**
 
 ## Việc cần làm trên phần cứng (chưa làm được trong CI)
